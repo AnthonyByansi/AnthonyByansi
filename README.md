@@ -1,39 +1,21 @@
-<h1 align="center"><a href="">About Me</a></h1>
+<div align="center">
 
-```python
-from life import Creativity
+# Byansi Anthony
 
+**DevSecOps · Secure Data Engineering · Reliability**
 
-class Life(Creativity):
-    def __init__(self):
-        self.Co-founder = "LyteLink"
-        self.current_job_title = "Data Engineer"
-        self.current_company = "Data Science Chronicles"  
+*Build it securely. Run it reliably. Test how it fails.*
 
-    def current_projects(self):
-        self.currently_learning = "Microservices & Chaos Engineering📚"
-        self.currently_working_on = "DevSecOps 🌱"
-        self.excited_for = "Site Reliability Engineering".
-    
-    def contact_me(self):
-        self.email = "byansianthony@gmail.com"
-        
-    def star_it(self):
-        if repo.useful:
-            return ⭐
-     
-    def fork_it(self):
-        if repo.useful:
-            return 🍴
- 
-if '__repo__' == '__helpful__':
-    star_it()
-    fork_it()
-```
-
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=AnthonyByansi&count_private=true&show_icons=true&bg_color=00000000)
+![DevSecOps](https://img.shields.io/badge/Focus-DevSecOps-0A0F1C?style=for-the-badge)
+![Data Engineering](https://img.shields.io/badge/Role-Data_Engineer-1F6FEB?style=for-the-badge)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-2EA043?style=for-the-badge&logo=gmail&logoColor=white)](mailto:byansianthony@gmail.com)
 
 
+![Anthony's GitHub stats](https://github-readme-stats.vercel.app/api?username=AnthonyByansi&count_private=true&show_icons=true&bg_color=00000000)
+
+</div>
+
+---
 
 
 
